@@ -274,3 +274,7 @@ wechat.run()
 2.微信3.x登录出现低版本可自动解除
 
 3.支持MCP服务，让ai操你作微信
+
+**QQ交流群**
+
+<img width="450" height="750" alt="qrcode_1798353823515" src="https://github.com/user-attachments/assets/156f939c-93a4-42bb-9796-08fcc755542b" />
